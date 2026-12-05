@@ -98,6 +98,17 @@ body {
     transition: background-color 0.3s ease;
 }
 
+button.adicionar-ao-carrinho-botao a {
+    color: #fff;
+    text-decoration: none;
+}
+.adicionar-ao-carrinho-botao a:hover {
+    
+    color: #fff;
+}
+
+
+
 
 @media (max-width: 768px) {
     .produto-card {
