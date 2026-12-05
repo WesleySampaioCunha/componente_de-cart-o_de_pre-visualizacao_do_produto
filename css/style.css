@@ -1,0 +1,129 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@700&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFE4B5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.produto-card {
+    height: 100vh;
+    background-color: #fff;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+}
+
+.produto-info {
+    padding: 5vh;
+    display: flex;
+    font-size: 30px;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.produto-info .primeiro-titulo {
+    color: #000;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+}
+.produto-info .produto-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 700;
+    width: 200px;
+    margin-bottom: 20px;
+    color: hsl(212, 21%, 14%);
+}
+
+.produto-info .produto-descricao {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    margin-bottom: 20px;
+    font-size: 1.25rem;
+    font-weight: 200;
+    width: 200px;
+    color: #000;
+}
+
+.produto-info .produto-preco {
+    font-family: 'Fraunces', serif;
+    font-weight: 700;
+    font-size: 30px;
+    color: green;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.produto-info .produto-preco strong {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 30px;
+    color: gray;
+    text-decoration: line-through;
+    margin-left: 10px;
+}
+
+
+
+.adicionar-ao-carrinho-botao i {
+    margin-right: 10px;
+    font-size: 20px;
+}
+.adicionar-ao-carrinho-botao {
+    background-color: #228B22;
+    margin-top: 20px;
+    color: #fff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+
+@media (max-width: 768px) {
+    .produto-card {
+        flex-direction: column;
+        height: 90%;
+        max-width: 350px;
+    }
+
+    .produto-image {
+        width: 100%;
+        height: auto;
+        background-image: url('../img/image-product-mobile.jpg');
+        background-size: cover;
+        background-position: center;
+    }
+
+    .produto-title {
+        font-size: 1.5rem;
+        width: auto;
+    }
+
+     .produto-descricao {
+        font-size: 14px;
+    }
+
+    .produto-preco{
+         font-size: 1.8rem;
+    }
+}
